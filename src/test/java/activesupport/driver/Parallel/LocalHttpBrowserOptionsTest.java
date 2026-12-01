@@ -59,13 +59,13 @@ class LocalHttpBrowserOptionsTest {
             assertEquals(local, disabledFeatures.stream().anyMatch(value -> value.contains("HttpsFirstBalancedModeAutoEnable")));
             assertEquals(local ? false : null, prefs.get("https_only_mode_enabled"));
             assertEquals(local ? false : null, prefs.get("https_upgrades_enabled"));
+            assertEquals(true, options.getCapability("se:downloadsEnabled"));
             if (edge) {
                 assertEquals(1, disabledFeatures.size(), "Keep Edge feature switches in a single argument");
                 assertTrue(disabledFeatures.getFirst().contains("BackForwardCache"));
                 assertEquals(false, prefs.get("safebrowsing.enabled"));
             } else {
                 assertEquals(true, prefs.get("custom.preference"));
-                assertEquals(local, Boolean.TRUE.equals(options.getCapability("se:downloadsEnabled")));
             }
             assertSame(remote ? remoteDrivers.constructed().getFirst()
                     : edge ? edgeDrivers.constructed().getFirst() : chromeDrivers.constructed().getFirst(), driver);
