@@ -40,8 +40,8 @@ public class ChromeSetUp {
         chromeOptions.addArguments("--window-size=1920,1080");
         chromeOptions.addArguments("--hide-scrollbars");
         chromeOptions.addArguments("--force-device-scale-factor=1");
+        chromeOptions.setEnableDownloads(true);
         if ("local".equalsIgnoreCase(Properties.get("env"))) {
-            chromeOptions.setEnableDownloads(true);
             chromeOptions.addArguments("--disable-features=HttpsUpgrades,HttpsFirstBalancedModeAutoEnable");
             Map<String, Object> prefs = new HashMap<>();
             if (chromeOptions.getCapability(ChromeOptions.CAPABILITY) instanceof Map<?, ?> chromiumOptions
