@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.26.1](https://github.com/dvsa/vol-active-support/compare/v2.26.0...v2.26.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* enable Chrome managed downloads in all environments ([45949a7](https://github.com/dvsa/vol-active-support/commit/45949a7af9d59aa54179592de0b76ded7d469623))
+* enable Chrome managed downloads in all environments ([97d49ad](https://github.com/dvsa/vol-active-support/commit/97d49ad8f3b3216f38ae35460004a06d69c4521b))
+
 ## [2.26.0](https://github.com/dvsa/vol-active-support/compare/v2.25.1...v2.26.0) (2026-11-19)
 
 
