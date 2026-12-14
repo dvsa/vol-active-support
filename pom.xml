@@ -75,6 +75,7 @@
         <!-- Browser Automation Tools -->
         <java-native-access.version>5.14.0</java-native-access.version>
         <autoIt.version>0.2.44</autoIt.version>
+        <jaxb.version>4.0.8</jaxb.version>
         <jacob.version>1.14.3</jacob.version>
 
         <!-- DVSA Internal -->
@@ -150,6 +151,18 @@
                 <groupId>com.fasterxml.jackson</groupId>
                 <artifactId>jackson-bom</artifactId>
                 <version>${jackson2.version}</version>
+                <type>pom</type>
+                <scope>import</scope>
+            </dependency>
+
+            <!-- JAXB (Jakarta XML Binding) - pins com.sun.xml.bind:jaxb-core/impl/jxc/xjc
+                 3.0.0-M4 and jakarta.xml.bind-api pulled in transitively by
+                 de.openkeyword:autoit. Remediates SNYK-JAVA-COMSUNXMLBIND-24334072
+                 (jaxb-core, fixed in 4.0.8). -->
+            <dependency>
+                <groupId>org.glassfish.jaxb</groupId>
+                <artifactId>jaxb-bom</artifactId>
+                <version>${jaxb.version}</version>
                 <type>pom</type>
                 <scope>import</scope>
             </dependency>
