@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.27.1](https://github.com/dvsa/vol-active-support/compare/v2.27.0...v2.27.1) (2026-12-21)
+
+
+### Bug Fixes
+
+* jaxb ([39ebe9a](https://github.com/dvsa/vol-active-support/commit/39ebe9aff51d590e25cb8b7f0160de93bc92de02))
+* jaxb ([2efbf4b](https://github.com/dvsa/vol-active-support/commit/2efbf4b1256cee1034e92bc15095388e59a7b97b))
+
 ## [2.27.0](https://github.com/dvsa/vol-active-support/compare/v2.26.1...v2.27.0) (2026-12-14)
 
 
