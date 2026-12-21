@@ -34,9 +34,9 @@
         <aws-sdk-batch.version>2.44.7</aws-sdk-batch.version>
 
         <!-- Jackson (JSON Processing) -->
-        <jackson3.version>3.2.4</jackson3.version>
-        <jackson2.version>2.22.4</jackson2.version>
-        <jackson-annotations.version>2.22</jackson-annotations.version>
+        <jackson3.version>3.3.1</jackson3.version>
+        <jackson2.version>2.23.1</jackson2.version>
+        <jackson-annotations.version>2.23</jackson-annotations.version>
 
         <!-- Apache Commons -->
         <commons-lang3.version>3.18.0</commons-lang3.version>
@@ -75,7 +75,7 @@
         <!-- Browser Automation Tools -->
         <java-native-access.version>5.14.0</java-native-access.version>
         <autoIt.version>0.2.44</autoIt.version>
-        <jaxb.version>4.0.8</jaxb.version>
+        <jaxb.version>4.0.10</jaxb.version>
         <jacob.version>1.14.3</jacob.version>
 
         <!-- DVSA Internal -->
@@ -654,6 +654,28 @@
                     <artifactId>slf4j-nop</artifactId>
                 </exclusion>
             </exclusions>
+        </dependency>
+
+        <!-- Pin JAXB modules directly so downstream consumers inherit the patched versions. -->
+        <dependency>
+            <groupId>com.sun.xml.bind</groupId>
+            <artifactId>jaxb-core</artifactId>
+            <version>${jaxb.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.sun.xml.bind</groupId>
+            <artifactId>jaxb-impl</artifactId>
+            <version>${jaxb.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.sun.xml.bind</groupId>
+            <artifactId>jaxb-jxc</artifactId>
+            <version>${jaxb.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.sun.xml.bind</groupId>
+            <artifactId>jaxb-xjc</artifactId>
+            <version>${jaxb.version}</version>
         </dependency>
 
         <!-- JACOB (Java-COM Bridge) -->
